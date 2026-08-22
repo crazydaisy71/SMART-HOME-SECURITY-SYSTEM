@@ -1,0 +1,95 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "name": "Admin",
+      "email": "admin@smarthome.local",
+      "passwordHash": "$2a$10$dBuiQX6.FJh8RK7lDj39tO9j4Cpm/NV5VouRQrNYc4hNqBNBoCJo6",
+      "role": "owner"
+    },
+    {
+      "id": "u2_1787362144592",
+      "name": "Yashika Naik",
+      "email": "yashikanaik1@gmail.com",
+      "passwordHash": "$2a$10$uGOfU0iTfHOZKwasy.uis.ZPXuQRlWKihimmosBg/8x7Cz3Y6wrqO",
+      "role": "member"
+    }
+  ],
+  "system": {
+    "armed": false,
+    "mode": "disarmed",
+    "lastChangedBy": null,
+    "lastChangedAt": null
+  },
+  "devices": [
+    {
+      "id": "d1",
+      "name": "Front Door Camera",
+      "type": "camera",
+      "location": "Front Door",
+      "status": "online"
+    },
+    {
+      "id": "d2",
+      "name": "Backyard Camera",
+      "type": "camera",
+      "location": "Backyard",
+      "status": "online"
+    },
+    {
+      "id": "d3",
+      "name": "Living Room Motion Sensor",
+      "type": "motion",
+      "location": "Living Room",
+      "status": "online"
+    },
+    {
+      "id": "d4",
+      "name": "Front Door Lock",
+      "type": "lock",
+      "location": "Front Door",
+      "status": "locked"
+    },
+    {
+      "id": "d5",
+      "name": "Garage Door Sensor",
+      "type": "contact",
+      "location": "Garage",
+      "status": "closed"
+    },
+    {
+      "id": "d6",
+      "name": "Kitchen Smoke Detector",
+      "type": "smoke",
+      "location": "Kitchen",
+      "status": "online"
+    }
+  ],
+  "sensors": [
+    {
+      "id": "s1",
+      "deviceId": "d3",
+      "type": "motion",
+      "location": "Living Room",
+      "state": "clear",
+      "lastTriggered": null
+    },
+    {
+      "id": "s2",
+      "deviceId": "d5",
+      "type": "contact",
+      "location": "Garage",
+      "state": "closed",
+      "lastTriggered": null
+    },
+    {
+      "id": "s3",
+      "deviceId": "d6",
+      "type": "smoke",
+      "location": "Kitchen",
+      "state": "clear",
+      "lastTriggered": null
+    }
+  ],
+  "alerts": []
+}

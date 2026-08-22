@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Sign in · SentryNest</title>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="auth-shell">
+    <div class="auth-card">
+      <div class="brand-row">
+        <div class="brand-mark">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 2L4 5v6c0 5 3.4 8.7 8 10 4.6-1.3 8-5 8-10V5l-8-3z" stroke="#e7ebf0" stroke-width="1.6" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div>
+          <div class="brand-name">SentryNest</div>
+          <div class="brand-sub">Home Security Console</div>
+        </div>
+      </div>
+
+      <h1 id="form-title">Sign in</h1>
+      <p class="lede" id="form-lede">Access your live security dashboard.</p>
+
+      <form id="login-form">
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" required autocomplete="email" placeholder="admin@smarthome.local" />
+        </div>
+        <div class="field">
+          <label for="password">Password</label>
+          <input type="password" id="password" required autocomplete="current-password" placeholder="••••••••" />
+        </div>
+
+        <div class="field" id="name-field" style="display:none;">
+          <label for="name">Full name</label>
+          <input type="text" id="name" autocomplete="name" placeholder="Jane Doe" />
+        </div>
+
+        <button type="submit" class="btn" id="submit-btn">Sign in</button>
+        <div class="form-msg" id="form-msg"></div>
+      </form>
+
+      <div class="switch-line">
+        <span id="switch-text">Don't have an account?</span>
+        <button type="button" id="switch-btn">Create one</button>
+      </div>
+
+      <div class="demo-hint">
+        Demo login → admin@smarthome.local / admin123
+      </div>
+    </div>
+  </div>
+
+  <script src="js/api.js"></script>
+  <script src="js/login.js"></script>
+</body>
+</html>
